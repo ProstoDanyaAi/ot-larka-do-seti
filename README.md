@@ -46,4 +46,11 @@ pnpm dev
 
 ## Сдача тестового
 
-Репозиторий, скриншоты меню и игрового экрана, история AI в Cursor.
+- Репозиторий: https://github.com/ProstoDanyaAi/ot-larka-do-seti
+- Скриншоты: [docs/SCREENSHOTS.md](./docs/SCREENSHOTS.md) и папка [docs/screenshots/](./docs/screenshots/)
+- История работы с ИИ: [docs/AI-WORK-HISTORY.md](./docs/AI-WORK-HISTORY.md) и [docs/ai-history/](./docs/ai-history/)
+
+```bash
+pnpm test          # unit-тесты
+node scripts/capture-mobile-screenshots.mjs   # переснять mobile (нужен pnpm dev)
+```
